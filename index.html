@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Casa di Aladdin</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #fff8e1;
+  margin: 0;
+  padding: 20px;
+}
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.product {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+button {
+  background: #25D366;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 10px;
+  font-size: 16px;
+}
+footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🧞‍♂️ La Casa di Aladdin</h1>
+  <p>Ogni tuo desiderio un ordine</p>
+</header>
+
+<div class="product">
+  <h3>Maglietta</h3>
+  <p>Prezzo: 20€</p>
+  <button onclick="order('Maglietta')">Ordina su WhatsApp</button>
+</div>
+
+<div class="product">
+  <h3>Borsa</h3>
+  <p>Prezzo: 50€</p>
+  <button onclick="order('Borsa')">Ordina su WhatsApp</button>
+</div>
+
+<div class="product">
+  <h3>Lampada Magica</h3>
+  <p>Prezzo: 35€</p>
+  <button onclick="order('Lampada Magica')">Ordina su WhatsApp</button>
+</div>
+
+<footer>
+  © La Casa di Aladdin
+</footer>
+
+<script>
+function order(product) {
+  window.location.href =
+  "https://wa.me/393409717138?text=Vorrei%20ordinare:%20" + encodeURIComponent(product);
+}
+</script>
+
+</body>
+</html>
+
